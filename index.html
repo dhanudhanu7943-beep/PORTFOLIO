@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protfolio</title>
+ 
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+      *
+{
+    margin: 0px;
+    padding: 0px;
+    scroll-behavior:smooth;
+}
+body
+{
+background:#4a4a4b;
+color:#faf8f8;
+margin: 0;
+}
+
+a
+{
+text-decoration:none;
+color: rgb(255, 252, 252);
+}
+header
+{  
+display: flex;    
+justify-content:space-between;
+background-color:orangered ;
+top: 0;
+position:sticky;
+height: 87px;
+
+}
+.menu li
+{
+display:inline-flex;
+padding: 30px 30px;
+font-size: larger;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+position: sticky;
+}
+.menu li a:hover
+{
+color:rgb(17, 17, 17);
+font-weight: 500;
+}
+#logo
+{
+text-transform: uppercase;
+font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+padding: 10px;
+font-size: 26px;
+color: rgb(255, 253, 255);
+border-radius: 2rem;
+height: 28px;
+margin: 15px 20px;
+font-weight:bold;
+
+}
+#call
+{
+background-color:rgb(245, 243, 245);
+color: antiquewhite;
+border-radius: 30px;
+height:25px ;
+
+margin: 25px 20px;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+font-weight:bold;
+padding: 10px;
+}
+html{
+    scroll-padding-top: 80px;
+}
+
+hr
+{
+    width: 101%;
+    position: absolute;
+    top: 14%;
+    right:0%;
+}
+
+
+#proimage
+{
+height: 350px;
+width: 350px;
+background-color: rgb(178, 238, 238);
+background-size: cover;
+border-radius: 90px;
+position: absolute;
+right: 75px;
+top: 36%;
+background-image: url("proimg.jpeg");
+box-shadow: 1px 1px 5px 5px orangered;
+}
+h3{
+    position:absolute;
+    top: 35%;
+    left: 10%;
+    font-size: x-large;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:rgb(254, 255, 255);
+    font-style: oblique;
+ 
+ 
+}
+h1
+{
+position: absolute;
+left: 10%;
+top: 42%;
+font-weight: 100 ;
+font-size: xx-large;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+color:rgb(254, 255, 255);
+font-style: oblique;
+
+
+}
+h4
+{
+position: absolute;
+left: 10%;
+top: 50%;
+font-size:x-large ;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+color:rgb(250, 54, 5);
+font-style: oblique;
+}
+.text
+{
+  position: absolute;
+  top: 55%;
+  left: 8%;
+  color: rgb(254, 255, 255);
+  font-style:normal;
+  font-size:large ;
+  font-weight: bold;
+  font-family: 'popins','Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+}
+button
+{
+height: 50px;
+color: rgb(10, 5, 0);
+border-radius: 15px;
+padding: 10px;
+position: absolute;
+font-weight: 900;
+left:10%;
+top: 78%;
+border:3px solid rgb(235, 60, 7) ;
+}
+button:hover
+{
+    background-color: rgb(235, 60, 7);
+    transform: scale(1,1);
+}
+
+#about
+{
+    height: 300px;
+    width: 770px;
+    display: flex;
+    border: 2px solid orangered;
+    position: absolute;
+    top: 134%;
+    left:24%;
+    background-color:rgb(252, 253, 253);
+    border-radius: 5%;
+    box-shadow: 2px 2px 2px 5px orangered ;
+    border: 5px solid black;
+    transition: 0.3s;
+
+    
+} 
+
+#about:hover{
+      transform:translateY(10px);
+    }
+
+h2{
+    position: absolute;
+    left:48%;
+    top:138%;
+    color:orangered;
+    font-size:xx-large;
+    font-weight: 900;
+}  
+
+p{
+    position: absolute;
+    left: 24%;
+    top: 148%;
+    text-align:justify;
+    font-size:large;
+    font-weight:500;
+    font-family: 'popins','Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: black;
+    padding:  30px;
+    align-items: center;
+    word-spacing: 5px;
+    line-height: 25px;
+
+}
+
+h5{
+    position: absolute;
+    left: 43%;
+    top: 5%;
+    text-align: center;
+    font-size: x-large;
+    font-weight: 900;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:  orangered;
+    position: absolute;
+}
+.con
+{
+    height: 550px;
+    width:1000px;
+    margin: 10px auto;
+    display: grid;
+    grid-template:repeat(3,2fr)/repeat(3,2fr) ;
+    column-gap: 10px;
+    row-gap: 15px;
+    border-radius: 5rem;
+    padding: 5px;
+    top: 230%;
+    left: 15%;
+    position: absolute;
+    box-shadow: 0px 0px 5px 5px orangered ;
+    
+    transition: 0.3s;
+}  
+#a2
+{
+    position: absolute;
+    top: 220%;
+    left: 48%;
+    font-size:xx-large;
+    font-weight: 900;
+    scroll-padding-top: 80px;
+    display: flex;
+
+}
+.b:hover
+{
+    background-color: rgb(245, 242, 245);
+    transform: scale(1,1);
+}
+
+#i1
+{
+height: 190px;
+width: 200px;
+background-color:rgb(238, 232, 232) ;
+border-radius: 30px;
+border: 3px groove rgb(19, 18, 18) ;
+transform: translate(2%,10%);
+position: absolute;
+background-image: url("https://media2.dev.to/dynamic/image/width=1280,height=720,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Foukk2p8uvogxaotpbai1.jpg");
+ background-size: cover;
+ left: 5%;
+ top: 0%;
+
+}
+#n1
+{
+    height: 5%;
+    width: 6%;
+    background-color: orangered;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 2px;
+    text-align: center;
+    top: 42%;
+    left: 13%;
+    position: absolute;
+} 
+
+#i2
+{
+ height: 190px;
+width: 200px;
+background-color:rgb(238, 232, 232) ;
+border-radius: 30px;
+border: 3px solid rgb(10, 10, 10) ;
+transform: translate(2%,10%);
+position: absolute;
+left: 36%;
+background-image: url("https://www.shutterstock.com/image-vector/css-file-format-vector-icon-600nw-2487957697.jpg");
+background-size: cover;
+top: 2%;
+}
+#n2
+{
+    height: 5%;
+    width: 6%;
+    background-color: orangered;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 2px;
+    text-align: center;
+    top: 42%;
+    left: 43%;
+    position: absolute;
+} 
+#i3
+{
+ height: 190px;
+width: 200px;
+background-color:rgb(238, 232, 232) ;
+border-radius: 30px;
+border: 3px solid rgb(15, 15, 15) ;
+transform: translate(2%,10%);
+position: absolute;
+left: 70%;
+background-image: url("https://png.pngtree.com/png-vector/20230219/ourmid/pngtree-javascript-vector-icon-design-illustration-png-image_6604214.png");
+background-size: cover;
+top:2%;
+}
+#n3
+{
+    height: 5%;
+    width: 6%;
+    background-color: orangered;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 2px;
+    text-align: center;
+    top: 42%;
+    left: 78%;
+    position: absolute;
+} 
+
+#i4
+{
+height: 190px;
+width: 200px;
+background-color:rgb(238, 232, 232) ;
+border-radius: 30px;
+border: 3px solid rgb(17, 17, 17) ;
+transform: translate(2%,10%);
+position: absolute;
+left: 5%;
+top: 51%;
+background-image: url("https://t3.ftcdn.net/jpg/03/67/11/50/360_F_367115012_XKquocU4xrg79qEk9ZhUWuuEoJlyUTsr.jpg");
+ background-size: cover;
+}
+#n4
+{
+    height: 5%;
+    width: 6%;
+    background-color: orangered;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 2px;
+    text-align: center;
+    top: 91%;
+    left: 12%;
+    position: absolute;
+} 
+
+#i5
+{
+height: 190px;
+width: 200px;
+background-color:rgb(238, 232, 232) ;
+border-radius: 30px;
+border: 3px solid rgb(15, 15, 15) ;
+transform: translate(2%,10%);
+position: absolute;
+left: 36%;
+top: 51%;
+background-image: url("https://static.vecteezy.com/system/resources/thumbnails/065/386/869/small_2x/figma-circle-logo-icon-figma-app-editable-transparent-background-premium-social-media-design-for-digital-download-free-png.png");
+ background-size: cover;
+}
+#n5
+{
+    height: 5%;
+    width: 6%;
+    background-color: orangered;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 2px;
+    text-align: center;
+    top: 91%;
+    left: 43%;
+    position: absolute;
+} 
+
+#i6
+{
+ height: 190px;
+width: 200px;
+background-color:rgb(238, 232, 232) ;
+border-radius: 30px;
+border: 3px solid rgb(17, 17, 17) ;
+transform: translate(2%,5%);
+position: absolute;
+left: 70%;
+top: 51%; 
+background-image: url("https://img.freepik.com/free-vector/creative-abstract-sql-illustration_52683-79681.jpg");
+background-size: cover;
+
+}
+#n6
+{
+    height: 5%;
+    width: 6%;
+    background-color: orangered;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 2px;
+    text-align: center;
+    top: 90%;
+    left: 78%;
+    position: absolute;
+} 
+
+.con:hover
+{
+ background-color: rgb(245, 243, 245);
+    transform: scale(1,1);
+}
+
+
+.c
+{
+    height: 300px;
+    width: 1000px;
+    background-color:rgb(248, 247, 248);
+    position:absolute;
+    background-size: cover;
+    border-radius: 5rem;
+    top:140%;
+    right: 2%;
+    margin: 10px;
+    border: 3px solid black;
+    outline: 4px groove orangered;
+    box-shadow: 0px 0px 5px 5px rgb(92, 91, 91) ;
+
+}
+.c:hover
+{
+    
+    transform: scale(1,1);
+}
+
+#img1
+{
+ height: 250px;
+width: 250px;
+background-color: rgb(238, 241, 241);
+background-size: cover;
+border-radius: 150px;
+position:absolute;
+right: 90px;
+top: 10%;
+right: 74%;
+background-image: url("NAGA.png");
+background-size: cover;
+border: 2px double white;
+border: 2px solid black;
+}
+#a3
+{
+    position: absolute;
+    bottom: 115%;
+    text-align: center;
+    font-weight:900;
+    font-size:xx-large;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    left: 43%;
+    bottom:120%;
+     color:orangered;
+} 
+
+p1
+{
+    position: absolute;
+    left: 30%;
+    top: 20%;
+    font-family:cursive;
+    font-weight: 900;
+    font-size: larger;
+    color: rgb(12, 12, 12);
+    box-shadow: 0px 0px 5px 5px orangered ;
+}
+P2
+{
+    position: absolute;
+    left: 30%;
+    top: 50%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 200;
+    font-size: large;
+    color: black;
+    
+}
+#n7
+{
+    position: absolute;
+    left: 38%;
+    top: 75%;
+    width: 10%;
+    background-color:rgb(247, 246, 245);
+    color:rgb(24, 23, 23);
+    height: 35px;
+    border-radius: 30px;
+    border: 2px solid rgb(63, 62, 62);
+    box-shadow: 0px 0px 5px 5px orangered ;
+    text-align: center;
+    padding: 5px;
+}
+.d
+{
+    height: 300px;
+    width: 1000px;
+    background-color:rgb(248, 248, 248);
+    position:absolute;
+    background-size: cover;
+    border-radius: 5rem;
+    top:210%;
+    right: 2%;
+    margin: 10px;
+    border: 3px solid black;
+    outline: 4px groove orangered;
+    box-shadow: 0px 0px 5px 5px rgb(92, 91, 91) ;
+}
+
+
+.d:hover
+{
+    
+    transform: scale(1,1);
+}
+#img2
+{
+height: 250px;
+width: 250px;
+background-color: rgb(238, 241, 241);
+background-size: cover;
+border-radius: 150px;
+position:absolute;
+right: 90px;
+top:215%;
+right: 72%;
+background-image: url("https://www.fxexchangerate.com/static/pair/usd/usdinr.webp");
+background-size: cover;
+border: 2px double rgb(14, 13, 13);
+}
+p3
+{
+    position: absolute;
+    left: 35%;
+    top: 225%;
+    font-family:cursive;
+    font-weight: 900;
+    font-size: larger;
+    color: rgb(14, 13, 13);
+    box-shadow: 0px 0px 5px 5px orangered ;
+}
+
+P4
+{
+    position: absolute;
+    left: 35%;
+    top: 240%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 200;
+    font-size: large;
+    color: rgb(15, 15, 15);
+}
+#n8
+{
+    position: absolute;
+    top: 255%;
+    width:10%;
+    left: 40%;
+    background-color:rgb(247, 246, 245);
+    color:rgb(24, 23, 23);
+    height: 35px;
+    border-radius: 30px;
+    border: 2px solid orangered;
+    padding: 5px;
+    box-shadow: 0px 0px 5px 5px orangered ;
+}
+.c1
+{
+    height: 300px;
+    width: 1000px;
+    background-color:rgb(248, 246, 248);
+    position:absolute;
+    background-size: cover;
+    border-radius: 5rem;
+    top:284%;
+    right: 2%;
+    margin: 10px;
+    border: 3px solid black;
+    outline: 4px groove orangered;
+    box-shadow: 0px 0px 5px 5px rgb(92, 91, 91) ;
+}
+.c1:hover
+{
+    
+    transform: scale(1,1);
+}
+#img3
+{
+height: 250px;
+width: 250px;
+background-color: rgb(238, 241, 241);
+background-size: cover;
+border-radius: 150px;
+position:absolute;
+right: 90px;
+top:290%;
+right:72%;
+background-image: url("tick\ booking.jpeg");
+background-size: cover;
+border: 2px double rgb(10, 10, 10);
+}
+#n9
+{
+    position: absolute;
+    top: 330%;
+    width:10%;
+    left: 40%;
+    background-color:rgb(247, 246, 245);
+    color:rgb(24, 23, 23);
+    height: 35px;
+    border-radius: 30px;
+    border: 2px solid orangered;
+    padding: 5px;
+    box-shadow: 0px 0px 5px 5px orangered ;
+}
+p5
+{
+    position: absolute;
+    left: 35%;
+    top: 297%;
+    font-family:cursive;
+    font-weight: 900;
+    font-size: larger;
+    color: rgb(14, 13, 13);
+    box-shadow: 0px 0px 5px 5px orangered ;
+}
+p6
+{
+    position: absolute;
+    left: 35%;
+    top: 310%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 200;
+    font-size: large;
+    color: rgb(14, 13, 13);
+}
+
+.c2
+{
+    height: 300px;
+    width: 1000px;
+    background-color:rgb(248, 246, 248);
+    position:absolute;
+    background-size: cover;
+    border-radius: 5rem;
+    top:354%;
+    right: 2%;
+    margin: 10px;
+    border: 3px solid black;
+    outline: 4px groove orangered;
+    box-shadow: 0px 0px 5px 5px rgb(92, 91, 91) ;
+}
+.c2:hover
+{
+    
+    transform: scale(1,1);
+}
+#img4
+{
+height: 250px;
+width: 250px;
+background-color: rgb(238, 241, 241);
+background-size: cover;
+border-radius: 150px;
+position:absolute;
+right: 90px;
+top:360%;
+right:72%;
+background-image: url("chco\ img.png");
+background-size: cover;
+border: 2px double rgb(10, 10, 10);
+}
+.title
+{
+  position: absolute;
+  top: 365%;
+  left: 36%;
+  font-family:cursive;
+    font-weight: 900;
+    font-size: larger;
+    color: rgb(14, 13, 13);
+    box-shadow: 0px 0px 5px 5px orangered ;
+}
+.desc1
+{
+     position: absolute;
+    left: 33%;
+    top: 375%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 200;
+    font-size: large;
+    color: rgb(14, 13, 13);
+}
+#n10
+{
+    position: absolute;
+    top: 397%;
+    width:10%;
+    left: 40%;
+    background-color:rgb(247, 246, 245);
+    color:rgb(24, 23, 23);
+    height: 35px;
+    border-radius: 30px;
+    border: 2px solid orangered;
+    padding: 5px;
+    box-shadow: 0px 0px 5px 5px orangered ;
+}
+.slider
+   {
+       min-height: 58vh;
+       width: 85%;
+        border-radius:15px ;
+       margin: 5rem  auto;
+       box-shadow:0px 5px 20px orangered;
+       background-color:rgb(253, 253, 249);
+       position:absolute;
+       top: 420%;
+       left: 6%;
+       border: 2px solid white;
+      
+    
+
+   }
+#imgs
+{
+    height: 88%;
+    width: 50%;
+    position:absolute;
+    left: 3%;
+    bottom: 6%;
+    border-radius: 8%;
+     border: 2px solid orangered;
+    background-image:url("ic1.jpg") ;
+    background-size: cover;
+  
+}   
+.btn-left
+{
+   position:absolute;
+   top:50%;
+   Left:-2%;
+   background-color: #f8f8f7fb;
+   padding:  1.3em 0.6em;
+   border-radius:2em;
+  transform:translateY(calc(-50%));
+   cursor:pointer;
+   color: black;
+   border:2px solid rgb(17, 17, 17);
+
+}
+ 
+ .btn-right
+{
+   position:absolute;
+    top:50%;
+    right:-2%;
+    background-color:#f5f4f3fb;
+    padding:1.3em 0.6em;
+    border-radius:2em;
+    transform: translateY(calc(-50%));
+    cursor:pointer; 
+    color: black;
+    border: 2px solid black;
+}
+
+.tittle
+{
+    position: absolute;
+    top: 440%;
+    left: 65%;
+    font-weight: 900%;
+    font-size:x-large;
+    color: rgb(19, 18, 18);
+    box-shadow: 0px 0px 2px 2px orangered;
+    padding: 3px;
+    border-radius: 5px;
+}
+.desc2
+{
+    position: absolute;
+    top: 448%;
+    left: 53%;
+    text-align:start;
+    color: rgb(15, 15, 15) ;
+    transition: 0.3s;
+     font-family:'popins','Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     word-spacing: 2px;
+    line-height: 24px;
+    background-color: #bfbfc780;
+    height:38%;
+    width: 30%;
+    text-align:justify; 
+    border-radius:20px;
+}
+.desc2:hover
+{
+    transform:translateY(15px);
+}
+#detail
+{
+   position: absolute;
+    bottom: 115%;
+    text-align: center;
+    font-weight:900;
+    font-size:xx-large;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    left: 43%;
+    top: 535%;
+    color:orangered;
+    
+}
+#btn3
+{
+    position:absolute;
+    height: 48px;
+    width: 15%;
+    top: 505%;
+    left: 45%;
+
+    
+}
+.contact-form{
+    height: 65%;
+    width: 50%;
+     position: absolute;
+      margin:auto;
+      background:#c5c1c1;
+       padding:40px;
+      border-radius:20px;
+      top: 550%;
+      left: 20%;
+      border: 3px solid orangered;
+      box-shadow:0 0 25px rgba(248, 101, 4, 0.3);
+    }
+    .contact-form input,
+    .contact-form textarea{
+      width:90%;
+      padding:15px;
+      margin-bottom:20px;
+      border:none;
+      background:white;
+      border-radius:10px;
+      outline:none;
+    
+    }
+    .contact-form input:hover
+    {
+       border: 1.5px solid orangered;
+      box-shadow:0 0 25px rgba(248, 101, 4, 0.3) 
+    }
+    .contact-form textarea:hover
+    {
+        border: 1.5px solid orangered;
+      box-shadow:0 0 25px rgba(248, 101, 4, 0.3)  
+    }
+  
+#btn2
+{
+    position:absolute;
+    top: 87%;
+    left: 42%;
+    
+}
+
+    </style>
+</head>
+
+
+    <body>
+         <header>
+      <a href="#"id ="logo">PROTFOLIO</a>
+  <nav>
+    <ul class="menu">
+        <li><a href="#ab">Home</a></li>
+         <li><a href="#about">About</a></li>
+         <li><a href="#a2">Skills</a></li>
+         <li><a href="#a3">Project</a></li>
+         <li><a href="#detail">Contact</a></li>
+
+
+    
+    </ul>
+    
+  </nav> 
+        
+   </header>
+     <div class="home">
+        <h3 id="ab">Hello! I Am </h3>
+        <h1>DHANALAKSHMI</h1>
+        <h4 > UIUX Designer</h4>
+        <p class="text">A passionate fresher UI/UX Designer skilled in wireframing, prototyping, and modern <br>interface design.
+                     I enjoy creating simple, engaging, and user-friendly experiences that<br>combine creativity with functionality.</p>
+           <a href="Dhanalakshmi_Resume_HD-1.pdf" download>
+             <button type="button">Download Resume</button></a>
+     
+        
+        <div id="proimage"></div>
+        <hr color="white" size="2">
+        
+        </div>  
+     
+      <div id="about" id="a1"></div>
+       <h2 >ABOUT</h2>
+        <P>A motivated BSc Computer Science graduate with a strong passion for designing <br>user-centered digital solutions. Skilled in Figma, HTML, CSS, and JavaScript, I enjoy creating <br>creative, functional, and visually engaging designs. Eager to learn emerging technologies <br>and stay updated with the latest UI/UX design trends, I aim to grow as a professional <br>designer and contribute to meaningful and impactful projects.</p>
+       
+            
+        </div>
+        <h5 id="a2"> SKILLS</h5>
+        <div class="con">
+
+         
+          <div class="box a1">
+            <div id="i1"></div>
+           <div id="n1">Html</div>
+            
+          </div>
+
+          <div class="box a2">
+            <div id="i2"></div>
+             <div id="n2">Css</div>
+          <div>  
+
+          <div class="box a3">
+            <div id="i3"></div>
+            <div id="n3"> JS</div>
+          </div>
+
+          <div class="box a4">
+            <div id="i4"></div>
+             <div id="n4">WF</div>
+          </div>
+
+          <div class="box a5">
+            <div id="i5"></div>
+             <div id="n5">Figma</div>
+          </div>
+
+           <div class="box a6">
+            <div id="i6"></div>
+            <div id="n6">SQL</div>
+          </div>
+          </div>
+
+          
+        <div class="c">
+            <h6 id="a3">PROJECT</h6>
+            <div id="img1"></div>
+            
+          <p1>Mobile Poster Design</p1>
+           <P2>This Project is a mobile shop poster ,Designed using HTML & CSS</P2>
+          
+            <a href="" download><button id="n7">VIEW</button></a>
+          </div>
+       <div class="d"></div>
+         
+           <div id="img2"></div>  
+           <p3>currency convertor</p3>
+           <p4>Built a Currency Converter project using JavaScript with real-time exchange <br>rate conversion and responsive user interface.</p4>
+          <a href=""><button id="n8">VIEW</button></a>
+           
+       <div class="c1"></div>
+          <div id="img3"></div>
+          <p5>Bus Ticket Booking</p5>
+          <p6>Bus ticket booking app designed to help users search, book, and manage<br> travel tickets easily. </p6>
+          <a href=""><button id="n9">VIEW</button></a>
+
+         <div class="c2"></div>
+          <div id="img4"></div>
+          <h2 class="title">Chocolate website</h2>
+          <p class="desc1">A premium chocolate website created using WordPress with <br>an attractive and user-friendly design.</p>
+          <a href=""><button id="n10">VIEW</button></a>
+  <div class="con2"></div>       
+    <div class="slider">
+        
+        <a class="btn btn-left"><i class="fa-solid fa-caret-left"></i></a>
+         <a class="btn btn-right"><i class="fa-solid fa-caret-right"></i></a>
+            <div id="imgs" class="img_container"></div>       
+         
+</div>
+
+
+         
+         
+         <div class="right"></div>
+          <div class="content">
+             <a href="https://www.figma.com/proto/vXcrgmifGsi8SBTgF0QSpJ/EXAMPLE-1?node-id=232-92&p=f&t=t2yzgdXPWy8cAhMp-1&scaling=scale-down&content-scaling=fixed&page-id=112%3A5&starting-point-node-id=112%3A55"><button id="btn3">View Project</button></a>
+            <h6 class="tittle">Ice Cream</h6>
+            <p class="desc2">This project is an online grocery shopping app,but instead of selling ice cream online, I designed it to give users the feeling of visiting and buying directly from an ice cream shop. I chose a pink color theme because it is attractive, visually pleasing, and mostly loved by children. The design creates a fun, friendly, and enjoyable shopping experience for users. </p>
+         
+        </div>
+          </div>  
+          
+            
+       
+          
+        <div>
+
+          <h1 id="detail">Contact </h1>
+          
+        
+          <div class="contact-form">
+          <form>
+        
+        <input type="text"placeholder=" Name">
+
+        <input type="email" placeholder="Email">
+        <input type="Mobile No" placeholder="Mobile No">
+         <textarea rows="6" placeholder="Message"></textarea>
+      <button id="btn2">Send Message</button>
+      </div>
+        </div>
+      </form>
+     <script>
+      document.getElementById("n1").addEventListener("click",function()
+      {
+        document.getElementById("img1").scrollIntoView({
+                    
+        });
+      });
+      document.getElementById("n2").addEventListener("click",function()
+      {
+        document.getElementById("img1").scrollIntoView({
+
+        });
+      });
+      document.getElementById("n3").addEventListener("click",function()
+      {
+        document.getElementById("img2").scrollIntoView({
+
+        });
+      });
+      document.getElementById("n4").addEventListener("click",function()
+      {
+        document.getElementById("img3").scrollIntoView({
+
+        });
+      });
+
+      document.getElementById("n5").addEventListener("click",function()
+      {
+        document.getElementById("img4").scrollIntoView({
+
+        });
+      });
+       const form = document.querySelector("form");
+
+       form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+    alert("please fill the form")
+});
+
+
+ const container=document.querySelector('.slider');
+       const btns=document.querySelectorAll('.btn');
+       const img_list=["1","2","3","4"];
+   let index=0;
+   btns.forEach((button)=>
+   {
+    button.addEventListener('click',()=>
+   {
+   console.log("clicked")
+    if(button.classList.contains('btn-left'))
+   {
+    index--;
+    if(index<0)
+    {
+    index=img_list.length-1;
+     }
+
+                container.style.background =
+                `url("ic${img_list[index]}.jpg") center/cover fixed no-repeat`;
+             }
+             else
+             {
+                index++;
+
+                if(index === img_list.length)
+                {
+                   index = 0;
+                }
+
+                container.style.background =
+                `url("ic${img_list[index]}.jpg") center/cover fixed no-repeat`;
+             }
+
+          });
+       });
+      
+    
+     </script>
+      </body>
+       </html>    
